@@ -19,7 +19,7 @@ Single-page dark portfolio showcasing AI/ML expertise, projects, and experience 
 
 - **Grove** — AI layer and FastAPI backend of a thinking-to-knowledge platform (internship, code under NDA)
 - **AI Financial Advisor** — multi-agent advisory platform with Graph-RAG
-  - [Live](https://ai-financial-advisor-summarizer.streamlit.app) · [GitHub](https://github.com/arghyadeep-deb/AI-Financial-Advisor)
+  - [Live pilot](https://advisor-pilot.onrender.com/app/) (free pilot on Render, may take a minute to wake) · [GitHub](https://github.com/arghyadeep-deb/AI-Financial-Advisor)
 - **Fairness-Aware Credit Scoring** — TabTransformer with a joint fairness/calibration loss (B.Tech major project)
   - [Live demo](https://fairness-aware-credit-scoring.onrender.com/) · [GitHub](https://github.com/arghyadeep-deb/fairness-aware-credit-scoring)
 - **Hybrid Movie Recommender** — TF-IDF + SVD item-to-item recommender
